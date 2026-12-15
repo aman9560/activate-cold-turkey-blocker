@@ -33,5 +33,5 @@ The intended workflow is:
 Clone this repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/ColdTurkeyBlockerActivator.git
-cd ColdTurkeyBlockerActivator
+git clone https://github.com/aman9560/activate-cold-turkey-blocker.git
+cd activate-cold-turkey-blocker
